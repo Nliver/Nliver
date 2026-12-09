@@ -1,13 +1,14 @@
 ### 👋 Hi there~ Somthing about me~
 
-Hi, I'm Nliver!, a passionate self-taught Full Stack Web Developer and **Developer Advocate** 🚀 from China.
+Hi, I'm Nliver! A veteran open source enthusiast, seasoned DevRel professional, and Full Stack Engineer 🚀 from China.
 
-- 🔭 I’m currently working on something cool 😉;
-- 🌱 I’m currently learning MySQL & Javascript & Typescript & Dart;
-- 💾 I’m currently studying knowledge about **Database** and **Machine Learning**;
-- ✨ I’m an open source enthusiast and active in many **open source** community organizations；
-- 💬 Ask me about anything, I am happy to help;
-- 📫 How to reach me: tinerist#outlook.com
+- 🔭 I’m currently working on something cool 😉
+- 🌱 I’m currently learning MySQL, JavaScript, TypeScript & Dart
+- 🤖 I’m also deeply interested in **AI, Agents, LLM, LLVM, and programming languages**
+- 💾 I’m currently studying **Database** and **Machine Learning**
+- ✨ As a long-time open source enthusiast, I’m active in many **open source** communities and organizations
+- 💬 Ask me about anything — I’m happy to help
+- 📫 How to reach me: opensourcetoworld#gmail.com
 
 <br>
 
