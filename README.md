@@ -3,7 +3,7 @@
 Hi, I'm Nliver! A veteran open source enthusiast, seasoned DevRel professional, and Full Stack Engineer 🚀 from China.
 
 - 🔭 I’m currently working on something cool 😉
-- 🌱 I’m currently learning MySQL, JavaScript, TypeScript & Dart
+- 🌱 I’m continuously diving deep into TypeScript, Rust, Kotlin, Go & XGo
 - 🤖 I’m also deeply interested in **AI, Agents, LLM, LLVM, and programming languages**
 - 💾 I’m currently studying **Database** and **Machine Learning**
 - ✨ As a long-time open source enthusiast, I’m active in many **open source** communities and organizations
